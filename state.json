@@ -9,7 +9,11 @@
       "Drejeskive 6": []
     },
     "01-12-2026": {
-      "Drejeskive 1": [],
+      "Drejeskive 1": [
+        17,
+        18,
+        19
+      ],
       "Drejeskive 2": [
         17,
         18,
