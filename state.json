@@ -1,7 +1,11 @@
 {
   "datoer": {
     "03-12-2026": {
-      "Drejeskive 1": [],
+      "Drejeskive 1": [
+        10,
+        11,
+        12
+      ],
       "Drejeskive 2": [],
       "Drejeskive 3": [],
       "Drejeskive 4": [],
