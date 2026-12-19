@@ -135,6 +135,29 @@
       "Drejeskive 4": [],
       "Drejeskive 5": [],
       "Drejeskive 6": []
+    },
+    "18-01-2027": {
+      "Drejeskive 1": [],
+      "Drejeskive 2": [
+        15,
+        16
+      ],
+      "Drejeskive 3": [
+        15,
+        16
+      ],
+      "Drejeskive 4": [],
+      "Drejeskive 5": [
+        15,
+        16
+      ],
+      "Drejeskive 6": [
+        15,
+        16,
+        17,
+        18,
+        19
+      ]
     }
   },
   "fejl_i_traek": 0,
